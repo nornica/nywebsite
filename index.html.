@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Academic Writing Order Form</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h2{
+    text-align:center;
+    color:#0066cc;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+}
+
+textarea{
+    height:120px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background:#0066cc;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#004c99;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Academic Writing Order Form</h2>
+
+<form action="submit.php" method="POST" enctype="multipart/form-data">
+
+<label>Full Name</label>
+<input type="text" name="name" required>
+
+<label>Email Address</label>
+<input type="email" name="email" required>
+
+<label>Phone Number</label>
+<input type="tel" name="phone">
+
+<label>Type of Paper</label>
+<select name="paper_type" required>
+<option value="">Select</option>
+<option>Essay</option>
+<option>Research Paper</option>
+<option>Case Study</option>
+<option>Dissertation</option>
+<option>Thesis</option>
+<option>Coursework</option>
+<option>Assignment</option>
+</select>
+
+<label>Academic Level</label>
+<select name="level">
+<option>High School</option>
+<option>College</option>
+<option>Undergraduate</option>
+<option>Master's</option>
+<option>PhD</option>
+</select>
+
+<label>Number of Pages</label>
+<input type="number" name="pages" min="1" required>
+
+<label>Formatting Style</label>
+<select name="format">
+<option>APA</option>
+<option>MLA</option>
+<option>Harvard</option>
+<option>Chicago</option>
+<option>IEEE</option>
+</select>
+
+<label>Deadline</label>
+<input type="datetime-local" name="deadline" required>
+
+<label>Assignment Instructions</label>
+<textarea name="instructions" placeholder="Enter your assignment instructions here..." required></textarea>
+
+<label>Upload Files</label>
+<input type="file" name="files">
+
+<label>Payment Method</label>
+<select name="payment">
+<option>M-Pesa</option>
+<option>PayPal</option>
+<option>Credit/Debit Card</option>
+<option>Bank Transfer</option>
+</select>
+
+<button type="submit">Submit Order</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
